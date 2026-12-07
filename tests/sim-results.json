@@ -1,0 +1,29 @@
+{
+  "spins": 1000000,
+  "rtp": 1.03639761675,
+  "hitRate": 0.430212,
+  "holdWinEvery": 14.771703325110419,
+  "freeSpinsEvery": 115.80775911986103,
+  "grandFullEvery": null,
+  "rtpParts": {
+    "lines": 0.24496004,
+    "scatter": 0.021518,
+    "holdWin": 0.6827183005,
+    "freeSpins": 0.08720127625
+  },
+  "avgHoldWinX": 10.084912189609584,
+  "avgFreeSpinsX": 10.098584394904458,
+  "jackpots": {
+    "MINI": 3027,
+    "MINOR": 751,
+    "MAJOR": 109,
+    "GRAND": 3
+  },
+  "tiersPer1000": {
+    "big": 60.394000000000005,
+    "mega": 8.522,
+    "epic": 1.067
+  },
+  "maxWinX": 1542.1875,
+  "seconds": 3.917
+}
